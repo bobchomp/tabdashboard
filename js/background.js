@@ -946,7 +946,7 @@ async function getUpcomingCalendarEvents() {
   return events;
 }
 
-const ICS_FEED_URL = "https://admin.dollopsicecream.co.uk/api/admin/ical?token=lDzWdnkupiLDYUUifZl7Luc3wygpundy";
+const ICS_FEED_URL = "https://www.dollopsicecream.co.uk/api/ical/ed1abc1189c8afc245d3c926cf6d5ce4f42c28cd9617fe6a";
 const ICS_FEED_CACHE_KEY = "icsFeedCache";
 const ICS_FEED_CACHE_MS = 15 * 60 * 1000;
 const ICS_FEED_LOOKAHEAD_DAYS = 7;
